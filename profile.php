@@ -1,13 +1,14 @@
-<?php 
+<?php
 include 'config/koneksi.php';
-include 'includes/header.php'; 
+include 'includes/header.php';
 
+# Fetch the latest profile data from the database
 $query = mysqli_query($koneksi, "SELECT * FROM profile ORDER BY id DESC LIMIT 1");
-$data  = mysqli_fetch_assoc($query);
+$data = mysqli_fetch_assoc($query);
 
 $sejarah = $data['sejarah'] ?? "Sejarah perusahaan belum dikonfigurasi di dashboard.";
-$visi    = $data['visi'] ?? "Visi belum diisi.";
-$misi    = $data['misi'] ?? "Misi belum diisi.";
+$visi = $data['visi'] ?? "Visi belum diisi.";
+$misi = $data['misi'] ?? "Misi belum diisi.";
 ?>
 
 <div class="row">
@@ -15,7 +16,7 @@ $misi    = $data['misi'] ?? "Misi belum diisi.";
         <h2 class="fw-bold">Profil Perusahaan</h2>
         <hr class="w-25 mx-auto">
     </div>
-    
+
     <div class="col-md-12 mb-5 profile-history-box p-4 rounded shadow-sm">
         <h3 class="text-primary fw-semibold">Sejarah Kami</h3>
         <p class="text-secondary" style="text-align: justify;"><?= nl2br($sejarah); ?></p>
