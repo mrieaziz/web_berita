@@ -2,7 +2,7 @@
 $host = "localhost";
 $user = "root";
 $pass = "";
-$db   = "db_company_profile";
+$db = "db_company_profile2";
 
 $koneksi = mysqli_connect($host, $user, $pass, $db);
 
