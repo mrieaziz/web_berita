@@ -1,0 +1,124 @@
+/* ==========================================================================
+   MindVibe.co.id - High-End Comprehensive Corporate Stylesheet
+   ========================================================================== */
+
+/* Fondasi Global */
+:root {
+    --mv-primary: #1e3a8a;
+    --mv-secondary: #0f172a;
+    --mv-accent: #ffc107;
+    --mv-light-gray: #f8fafc;
+    --mv-border: #e2e8f0;
+}
+
+body {
+    background-color: #ffffff;
+    color: #334155;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Premium Hero Layout */
+.hero-detailed {
+    background: radial-gradient(circle at 90% 10%, rgba(255, 193, 7, 0.08), transparent 40%),
+                linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    border-bottom: 5px solid var(--mv-accent);
+    position: relative;
+    padding: 100px 0;
+}
+
+/* Card Berkas & Grid Sistem */
+.detailed-card {
+    background: #ffffff;
+    border: 1px solid var(--mv-border);
+    border-radius: 16px;
+    padding: 30px;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.detailed-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.06);
+    border-color: var(--mv-accent);
+}
+
+/* Angka Indikator Alur Proses */
+.process-number {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #f1f5f9;
+    line-height: 1;
+    transition: color 0.3s ease;
+}
+
+.detailed-card:hover .process-number {
+    color: rgba(255, 193, 7, 0.15);
+}
+
+/* Elemen Stat Khusus */
+.stat-box-premium {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Badge Gaya Baru */
+.badge-mv {
+    background-color: rgba(255, 193, 7, 0.15);
+    color: var(--mv-accent);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 6px 16px;
+    border-radius: 30px;
+}
+
+/* ==========================================================================
+   MindVibe.co.id - Premium Dashboard Admin Stylesheet
+   ========================================================================== */
+
+/* Sidebar Navigation Layout */
+.admin-sidebar {
+    background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+    box-shadow: 4px 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.admin-nav-link {
+    color: #94a3b8;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+
+.admin-nav-link:hover, .admin-nav-link.active {
+    background-color: rgba(255, 193, 7, 0.15);
+    color: #ffc107 !important;
+}
+
+/* Dashboard Metric Analytics Cards */
+.metric-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.3s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.03);
+}
+
+/* Mini Progress Bar Chart (CSS Pure) */
+.progress-bar-custom {
+    height: 8px;
+    border-radius: 4px;
+    background-color: #e2e8f0;
+    overflow: hidden;
+}
+
+.progress-fill-warning { width: 75%; background-color: #ffc107; }
+.progress-fill-primary { width: 45%; background-color: #3b82f6; }
+.progress-fill-success { width: 85%; background-color: #10b981; }
